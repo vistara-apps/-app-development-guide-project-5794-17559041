@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 220 12% 15%;
+    --accent: 160 100% 40%;
+    --primary: 210 80% 50%;
+    --surface: 220 12% 20%;
+    --text-primary: 0 0% 95%;
+    --text-secondary: 0 0% 70%;
+  }
+  
+  body {
+    @apply bg-bg text-text-primary font-body;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-md transition-all duration-250 font-medium;
+  }
+  
+  .btn-accent {
+    @apply bg-accent hover:bg-accent/90 text-black px-4 py-2 rounded-md transition-all duration-250 font-medium;
+  }
+  
+  .card {
+    @apply bg-surface border border-white/10 rounded-lg p-6 shadow-card;
+  }
+  
+  .input-field {
+    @apply bg-surface border border-white/20 rounded-md px-3 py-2 text-text-primary placeholder:text-text-secondary focus:border-accent focus:outline-none transition-all duration-250;
+  }
+  
+  .ico-card {
+    @apply card hover:border-accent/30 transition-all duration-250 cursor-pointer;
+  }
+  
+  .ico-card-active {
+    @apply ico-card border-accent/50 animate-pulse-glow;
+  }
+  
+  .ico-card-upcoming {
+    @apply ico-card border-primary/30;
+  }
+  
+  .ico-card-completed {
+    @apply ico-card border-white/20 opacity-75;
+  }
+  
+  .text-display {
+    @apply text-5xl font-bold font-display leading-tight;
+  }
+  
+  .text-heading {
+    @apply text-2xl font-semibold font-display;
+  }
+  
+  .text-body {
+    @apply text-base font-medium leading-7;
+  }
+}
